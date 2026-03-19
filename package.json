@@ -1,0 +1,12 @@
+{
+  "name": "shamrock-surgical",
+  "version": "1.0.0",
+  "description": "Shamrock Surgical Landing Page",
+  "main": "script.js",
+  "scripts": {
+    "dev": "npx live-server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
